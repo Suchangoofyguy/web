@@ -1,0 +1,14 @@
+#box{
+    justify-content: center;
+    width: 500px;
+    height: 100px;
+    background-color: rgb(66, 91, 112);
+}
+
+#box1{
+    align-items: center;
+    display: flex;
+    width: 100px;
+    height: 500px;
+    background-color: rgb(0, 136, 255);
+}
